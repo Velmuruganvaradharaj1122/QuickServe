@@ -1,0 +1,21 @@
+{
+  "name": "QuickServe",
+  "title": "Send a kitchen order and forecast tomorrow",
+  "fields": [
+    "Dish",
+    "Order quantity",
+    "Yesterday sold",
+    "Same day last week",
+    "Weekend tomorrow (0 or 1)"
+  ],
+  "sample": [
+    "Masala dosa",
+    2,
+    40,
+    55,
+    1
+  ],
+  "unit": "servings",
+  "source": "Synthetic teaching examples only. Metrics do not measure real-world performance.",
+  "kind": "number"
+}

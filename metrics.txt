@@ -1,0 +1,1 @@
+MAE 5.6087 • 640 training / 160 test
